@@ -1,4 +1,4 @@
-# Hep_Ploidy_protocol
+# Stereo‑cell‑based Hepatocyte Ploidy Identification Workflow : SCIPI
 
 This is the ploidy identification workflow from the article "Stereo-cell Deciphers the Spatial and Functional Heterogeneity of Polyploid Hepatocytes". 
 The method employs deep learning techniques: Cellpose & StarDist to accurately identify DAPI fluorescence-stained images and brightfield images, respectively. 
